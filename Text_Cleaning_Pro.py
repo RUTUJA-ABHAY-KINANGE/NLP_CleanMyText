@@ -7,9 +7,9 @@ from nltk.tokenize import word_tokenize  # Used to split text into words (tokens
 import nltk                         # Main NLTK library for NLP tasks
 
 # Download required NLTK resources (run once, then you can comment them)
-# nltk.download('punkt')            # Needed for word tokenization
-# nltk.download('punkt_tab')        # Needed internally by tokenizer
-# nltk.download('stopwords')        # Needed to remove stopwords
+nltk.download('punkt')            # Needed for word tokenization
+nltk.download('punkt_tab')        # Needed internally by tokenizer
+nltk.download('stopwords')        # Needed to remove stopwords
 
 st.title("🧹 Clean My Text")        # Displays the title of the web app
 
@@ -58,3 +58,4 @@ if st.button("Clean Text"):
 
     st.write(result)  
     # Displays the final cleaned text on the web app
+
